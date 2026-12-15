@@ -6,5 +6,5 @@ services:
     plan: free
     branch: main
     rootDir: .
-    buildCommand: "mkdir -p dist && cp index.html dist/index.html"
+    buildCommand: "mkdir -p dist/assets && cp index.html dist/index.html && cp -r assets/. dist/assets/"
     staticPublishPath: dist
