@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset="1" stop-color="#0A0F1E"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ADE80"/><stop offset="1" stop-color="#16A34A"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.03"/></linearGradient></defs>
+<rect width="900" height="620" fill="url(#bg)"/>
+<circle cx="740" cy="120" r="160" fill="#4ADE80" opacity="0.14"/><circle cx="150" cy="520" r="140" fill="#16A34A" opacity="0.12"/>
+<g transform="rotate(-3 450 300)"><rect x="190" y="80" width="520" height="380" rx="24" fill="url(#glass)" stroke="#4ADE80" stroke-opacity="0.7" stroke-width="3"/>
+<rect x="190" y="80" width="520" height="52" rx="24" fill="#ffffff" opacity="0.08"/>
+<circle cx="230" cy="106" r="9" fill="#F87171"/><circle cx="262" cy="106" r="9" fill="#FBBF24"/><circle cx="294" cy="106" r="9" fill="#34D399"/>
+<text x="450" y="285" font-family="Arial, sans-serif" font-size="110" font-weight="bold" fill="url(#ac)" text-anchor="middle">$</text>
+<text x="450" y="365" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#F8FAFC" text-anchor="middle">Allowance Manager</text>
+<text x="450" y="410" font-family="Arial, sans-serif" font-size="24" fill="#94A3B8" text-anchor="middle">Financial Literacy</text></g>
+<rect x="320" y="480" width="260" height="46" rx="23" fill="url(#ac)"/>
+<text x="450" y="512" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0A0F1E" text-anchor="middle">STUDENT PROJECT</text>
+</svg>

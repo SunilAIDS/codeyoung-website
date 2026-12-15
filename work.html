@@ -1,0 +1,473 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Work &amp; Curriculum Showcase — Codeyoung</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#0A0F1E',
+        'electric-blue': '#2563EB',
+        'on-electric-blue': '#FFFFFF',
+        'cyan-accent': '#22D3EE',
+        'on-cyan-accent': '#0A0F1E',
+        'amber-cta': '#F59E0B',
+        'on-amber-cta': '#0A0F1E',
+        'surface': '#0A0F1E',
+        'on-surface': '#F8FAFC',
+        'surface-container-low': '#101628',
+        'on-surface-container-low': '#F8FAFC',
+        'surface-container': '#161B2B',
+        'on-surface-container': '#F8FAFC',
+        'surface-container-high': '#1E2538',
+        'on-surface-container-high': '#F8FAFC',
+        'muted': '#94A3B8',
+        'outline': '#2B3040',
+        'outline-variant': '#414658',
+        'primary-20': '#002A78',
+        'primary-40': '#0053DB',
+        'primary-80': '#B4C5FF',
+        'secondary-20': '#00363E',
+        'secondary-80': '#2FD9F4',
+        'tertiary-20': '#472A00',
+        'tertiary-80': '#FFB95F',
+        'success': '#10B981',
+        'on-success': '#0A0F1E',
+        'error': '#DE3730',
+        'on-error': '#070707',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '56px',
+        'section-md': '80px',
+        'section-lg': '120px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'code': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'code-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-electric-blue selection:text-on-electric-blue">
+  <div class="min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Ambient background mesh -->
+    <div class="pointer-events-none fixed inset-0 overflow-hidden z-0" aria-hidden="true">
+      <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-electric-blue/15 blur-3xl"></div>
+      <div class="absolute top-1/2 -right-32 w-96 h-96 rounded-full bg-cyan-accent/10 blur-3xl"></div>
+    </div>
+
+    <!-- Sticky Glass Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-50 border-b border-outline bg-surface/80 backdrop-blur-xl">
+      <div class="max-w-7xl mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="index.html" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-accent rounded-sm shrink-0">
+          <img src="assets/logo.png" alt="Codeyoung Company Logo" class="w-11 h-11 rounded-md object-cover border border-cyan-accent/50 shadow-[0_0_18px_rgba(34,211,238,0.28)]">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-display text-title-md tracking-tight text-on-surface" data-design-text-token="title-md">Code<span class="text-cyan-accent">young</span></span>
+            <span class="hidden sm:inline-flex items-center rounded-full border border-cyan-accent/30 bg-cyan-accent/10 px-2 py-0.5 font-label text-label-sm text-cyan-accent" data-design-text-token="label-sm">LIVE 1:1</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="index.html" class="font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="services.html" class="font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Courses</span>
+          </a>
+          <a href="work.html" aria-current="page" class="font-label text-label-lg text-cyan-accent transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Student Work</span>
+          </a>
+          <a href="#" class="font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About Us</span>
+          </a>
+          <a href="#" class="font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Blogs</span>
+          </a>
+          <a href="#" class="font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact Us</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center shrink-0 rounded-full bg-amber-cta text-on-amber-cta px-gutter-md md:px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-tertiary-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-accent">
+            <span data-design-text-token="label-lg">Free Trial</span>
+          </button>
+
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline bg-surface-container/80 text-on-surface transition-colors duration-state-change ease-state-change hover:border-cyan-accent hover:text-cyan-accent">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 relative z-10">
+
+      <!-- Hero & Breadcrumb -->
+      <section class="py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+          <nav data-component-id="breadcrumb-standard" data-component-type="breadcrumb" data-component-variant="standard" aria-label="Breadcrumb" class="inline-flex items-center">
+            <ol class="flex flex-wrap items-center gap-gutter-sm">
+              <li class="inline-flex items-center gap-gutter-sm">
+                <a href="index.html" class="font-body text-body-sm text-muted hover:text-cyan-accent transition-colors duration-state-change">
+                  <span data-design-text-token="body-sm">Home</span>
+                </a>
+                <span class="text-muted select-none" aria-hidden="true">/</span>
+              </li>
+              <li aria-current="page" class="font-body text-body-sm text-on-surface">
+                <span data-design-text-token="body-sm">Student Work</span>
+              </li>
+            </ol>
+          </nav>
+
+          <div class="max-w-3xl flex flex-col gap-gutter-md">
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Student Projects That Speak for Themselves
+            </h1>
+            <p class="font-body text-body-lg text-muted text-pretty" data-design-text-token="body-lg">
+              Real games, mobile apps, Python simulations, and AI tools built by Codeyoung students across 64,808+ live 1:1 learning journeys.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Tabs + 9 Student Project Cards Grid -->
+      <section class="pb-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Filter student projects by subject" class="inline-flex flex-wrap items-center gap-gutter-sm p-gutter-xs rounded-full border border-outline bg-surface-container/80 backdrop-blur-md">
+              <button role="tab" aria-selected="true" data-filter="all" class="filter-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg bg-electric-blue text-on-electric-blue transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">All</span>
+              </button>
+              <button role="tab" aria-selected="false" data-filter="coding" class="filter-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Coding</span>
+              </button>
+              <button role="tab" aria-selected="false" data-filter="appdev" class="filter-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">App Dev</span>
+              </button>
+              <button role="tab" aria-selected="false" data-filter="ai" class="filter-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">AI &amp; Python</span>
+              </button>
+              <button role="tab" aria-selected="false" data-filter="stem" class="filter-tab rounded-full px-gutter-lg py-gutter-sm font-label text-label-lg text-muted hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Math &amp; Robotics</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- 1 -->
+            <a href="#" data-category="coding" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-scratch.svg" alt="Scratch Space Explorer Game" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Scratch Space Explorer</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">Coding · Grade 3 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Interactive multi-level arcade game built with Scratch loops, events, and collision physics.</p>
+            </a>
+
+            <!-- 2 -->
+            <a href="#" data-category="ai" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-ai.svg" alt="Generative AI Quiz Buddy" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Generative AI Study Buddy</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">AI &amp; Python · Grade 9 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Python flashcards and concept explainer powered by prompt engineering and LLM APIs.</p>
+            </a>
+
+            <!-- 3 -->
+            <a href="#" data-category="appdev" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-mit.svg" alt="MIT App Inventor Habit Tracker" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">EcoHabit Mobile Tracker</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">App Dev · Grade 6 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Android app built in MIT App Inventor tracking daily recycling streaks and water savings.</p>
+            </a>
+
+            <!-- 4 -->
+            <a href="#" data-category="stem" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-robot.svg" alt="Smart Obstacle Rover" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Autonomous Sensor Rover</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">Robotics · Grade 7 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Simulated ultrasonic obstacle-avoidance robot programmed in Sandbox circuit logic.</p>
+            </a>
+
+            <!-- 5 -->
+            <a href="#" data-category="coding" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-solar.svg" alt="Interactive Solar System Web App" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Solar System Web Atlas</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">Coding · Grade 8 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Responsive HTML, CSS, and JavaScript astronomy explorer with planet orbit calculators.</p>
+            </a>
+
+            <!-- 6 -->
+            <a href="#" data-category="appdev" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-money.svg" alt="Pocket Allowance Manager" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Pocket Allowance Planner</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">App Dev · Grade 7 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Combining Financial Literacy &amp; App Development to track saving goals and expenses.</p>
+            </a>
+
+            <!-- 7 -->
+            <a href="#" data-category="ai" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-weather.svg" alt="Python Weather Predictor" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Python Climate Visualizer</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">AI &amp; Python · Grade 10 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Machine learning regression model forecasting local rainfall trends in Python.</p>
+            </a>
+
+            <!-- 8 -->
+            <a href="#" data-category="stem" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-fractals.svg" alt="Geometry Fractals Lab" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Geometry Fractals Lab</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">Math &amp; Coding · Grade 5 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Visualizing angles, symmetry, and recursive math patterns on the Sandbox canvas.</p>
+            </a>
+
+            <!-- 9 -->
+            <a href="#" data-category="coding" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="project-card group h-full rounded-xl border border-outline bg-surface-container/80 backdrop-blur-xl p-gutter-lg flex flex-col gap-gutter-md transition-colors duration-state-change hover:border-cyan-accent/60">
+              <div class="w-full h-48 rounded-md bg-surface-container-high border border-outline overflow-hidden">
+                <img src="assets/work-quiz.svg" alt="Student Quiz Arena Web App" class="w-full h-full object-cover">
+              </div>
+              <header class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-title-md text-on-surface group-hover:text-cyan-accent transition-colors duration-state-change" data-design-text-token="title-md">Math Speedster Quiz Arena</h2>
+                <p class="text-body-sm text-cyan-accent tabular-nums" data-design-text-token="body-sm">Coding · Grade 7 Student</p>
+              </header>
+              <p class="text-body-sm text-muted" data-design-text-token="body-sm">Timed mental math challenge web app with instant scoreboards and streak badges.</p>
+            </a>
+          </div>
+
+          <!-- Load More Button -->
+          <div class="flex justify-center pt-gutter-md">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center rounded-full border border-outline-variant bg-surface-container/80 backdrop-blur-md text-on-surface px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change hover:border-cyan-accent hover:text-cyan-accent">
+              <span data-design-text-token="label-lg">Load More Student Projects</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="py-section-md">
+        <div class="max-w-7xl mx-auto px-gutter-lg">
+          <div class="relative rounded-xl border border-outline-variant bg-surface-container overflow-hidden p-gutter-xl lg:p-section-sm">
+            <img src="assets/cta.svg" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-35">
+            <div class="absolute inset-0 bg-surface/90" aria-hidden="true"></div>
+            <div class="relative z-10 max-w-2xl flex flex-col gap-gutter-lg">
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                Ready for Your Child to Build Their First Project?
+              </h2>
+              <p class="font-body text-body-lg text-muted text-pretty" data-design-text-token="body-lg">
+                Book a FREE 1:1 trial class and watch your child create their first interactive project with a Top 1% mentor.
+              </p>
+              <div>
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-amber-cta text-on-amber-cta px-gutter-lg py-gutter-md font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-tertiary-80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-accent">
+                  <span data-design-text-token="label-lg">Book a FREE Trial Class</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="border-t border-outline bg-surface-container-low relative z-10">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-section-sm flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-xl">
+          <div class="lg:col-span-1 flex flex-col gap-gutter-md">
+            <a href="index.html" class="inline-flex items-center gap-gutter-sm">
+              <img src="assets/logo.png" alt="Codeyoung Company Logo" class="w-10 h-10 rounded-md object-cover border border-cyan-accent/40">
+              <span class="font-display text-title-md text-on-surface" data-design-text-token="title-md">Code<span class="text-cyan-accent">young</span></span>
+            </a>
+            <p class="font-body text-body-sm text-muted" data-design-text-token="body-sm">
+              Empowering kids of today to become the innovators of tomorrow through live 1:1 online classes since 2019.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Online Classes</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="services.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Coding for Kids</a></li>
+              <li><a href="services.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Math for Kids</a></li>
+              <li><a href="services.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">English for Kids</a></li>
+              <li><a href="services.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Science for Kids</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Coding Tracks</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="work.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Scratch &amp; MIT App Inventor</a></li>
+              <li><a href="work.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Web &amp; App Development</a></li>
+              <li><a href="work.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Python &amp; Deep Learning</a></li>
+              <li><a href="work.html" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Generative AI for Kids</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Platforms</h3>
+            <ul class="flex flex-col gap-gutter-xs">
+              <li><a href="#" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">AfterSchool App</a></li>
+              <li><a href="#" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">Sandbox Workbench</a></li>
+              <li><a href="#" class="font-body text-body-sm text-muted hover:text-cyan-accent" data-design-text-token="body-sm">FAQs for Parents</a></li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Get in Touch</h3>
+            <p class="font-body text-body-sm text-muted" data-design-text-token="body-sm">support@codeyoung.com</p>
+            <p class="font-body text-body-sm text-muted tabular-nums" data-design-text-token="body-sm">+91-88844-59977</p>
+            <form class="flex items-center gap-gutter-xs pt-gutter-xs" onsubmit="event.preventDefault();">
+              <label for="footer-email-work" class="sr-only">Email community</label>
+              <input id="footer-email-work" type="email" placeholder="Parent email" class="w-full rounded-full border border-outline bg-surface-container px-gutter-md py-gutter-sm text-body-sm text-on-surface placeholder:text-muted focus:border-cyan-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-accent">
+              <button type="submit" class="rounded-full bg-electric-blue text-on-electric-blue px-gutter-md py-gutter-sm font-label text-label-md hover:bg-primary-40 transition-colors duration-state-change shrink-0">
+                <span data-design-text-token="label-md">Join</span>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-outline flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-muted" data-design-text-token="body-sm">
+            © 2026 Smart Owl Education Pvt Ltd (Codeyoung). All rights reserved.
+          </p>
+          <div class="flex items-center gap-gutter-md text-muted">
+            <a href="#" aria-label="YouTube" class="hover:text-cyan-accent transition-colors duration-state-change">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="hover:text-cyan-accent transition-colors duration-state-change">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="hover:text-cyan-accent transition-colors duration-state-change">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.filter-tab');
+      var cards = document.querySelectorAll('.project-card');
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          tabs.forEach(function (t) {
+            var active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            t.classList.toggle('bg-electric-blue', active);
+            t.classList.toggle('text-on-electric-blue', active);
+            t.classList.toggle('text-muted', !active);
+          });
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
