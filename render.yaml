@@ -6,5 +6,5 @@ services:
     plan: free
     branch: main
     rootDir: .
-    buildCommand: "echo 'Static site - no build step'"
-    staticPublishPath: .
+    buildCommand: "mkdir -p dist && cp index.html dist/index.html"
+    staticPublishPath: dist
