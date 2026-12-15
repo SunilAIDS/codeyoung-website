@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: codeyoung-website
+    env: static
+    region: singapore
+    plan: free
+    branch: main
+    rootDir: .
+    buildCommand: "echo 'Static site - no build step'"
+    staticPublishPath: .
