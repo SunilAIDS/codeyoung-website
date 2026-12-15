@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1e3a"/><stop offset="0.55" stop-color="#0A0F1E"/><stop offset="1" stop-color="#12264f"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.04"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+<linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<radialGradient id="glow" cx="0.7" cy="0.3" r="0.9"><stop offset="0" stop-color="#2563EB" stop-opacity="0.55"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+</defs><rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#glow)"/>
+<circle cx="900" cy="180" r="150" fill="#22D3EE" opacity="0.16"/><circle cx="230" cy="620" r="180" fill="#F59E0B" opacity="0.12"/>
+<g transform="rotate(-8 600 400)"><rect x="300" y="240" width="600" height="340" rx="28" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+<rect x="300" y="240" width="600" height="64" rx="28" fill="#ffffff" opacity="0.10"/>
+<circle cx="345" cy="272" r="11" fill="#F87171"/><circle cx="385" cy="272" r="11" fill="#FBBF24"/><circle cx="425" cy="272" r="11" fill="#34D399"/>
+<text x="345" y="385" font-family="Consolas, monospace" font-size="40" fill="#22D3EE">&lt;div class="future"&gt;</text>
+<text x="385" y="445" font-family="Consolas, monospace" font-size="40" fill="#F8FAFC">learn.code_young();</text>
+<text x="345" y="505" font-family="Consolas, monospace" font-size="40" fill="#34D399">&lt;/div&gt;</text></g>
+<g transform="rotate(10 880 200)"><rect x="780" y="110" width="210" height="150" rx="18" fill="url(#glass)" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="2"/><text x="885" y="205" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#22D3EE" text-anchor="middle">1:1</text></g>
+<g><rect x="120" y="540" width="190" height="130" rx="18" fill="url(#glass)" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2"/><text x="215" y="622" font-family="Arial, sans-serif" font-size="58" font-weight="bold" fill="#FBBF24" text-anchor="middle">Ages 5-18</text></g>
+<text x="600" y="60" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#F8FAFC" text-anchor="middle" letter-spacing="4">LIVE 1:1 ONLINE CLASSES</text></svg>
